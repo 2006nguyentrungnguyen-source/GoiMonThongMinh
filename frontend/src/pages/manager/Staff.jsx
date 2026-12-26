@@ -49,7 +49,7 @@ function StaffForm({ initial, isMe, onClose, onSaved, onDelete }) {
             required={isNew}
             readOnly={!isNew}
             style={!isNew ? { background: 'var(--surface-300)' } : undefined}
-            hint={!isNew ? 'Không đổi được tên đăng nhập' : undefined}
+            hint={!isNew ? '' : undefined}
             {...f.bind('username')}
             onChange={(e) => isNew && f.set('username', e.target.value)}
             error={f.errors.username}
@@ -59,7 +59,7 @@ function StaffForm({ initial, isMe, onClose, onSaved, onDelete }) {
           ) : (
             <div className="field">
               <label>Trạng thái</label>
-              <div className="row small" style={{ minHeight: 40 }}>{initial.active ? <Badge tone="success">Hoạt động</Badge> : <Badge tone="danger">Đã khóa</Badge>}{initial.role !== 'ADMIN' && <span className="muted">Đổi mật khẩu bằng nút “Đặt lại mật khẩu”</span>}</div>
+              <div className="row small" style={{ minHeight: 40 }}>{initial.active ? <Badge tone="success">Hoạt động</Badge> : <Badge tone="danger">Đã khóa</Badge>}{initial.role !== 'ADMIN' && <span className="muted"></span>}</div>
             </div>
           )}
         </div>
