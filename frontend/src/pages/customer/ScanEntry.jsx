@@ -118,7 +118,7 @@ export default function ScanEntry() {
         <button type="submit" className="k-btn" disabled={sending}>
           {sending ? 'Đang vào bàn...' : 'Bắt đầu gọi món'}
         </button>
-        <p className="k-foot-note">Số điện thoại dùng để ghi nhận đơn và tích điểm.</p>
+        <p className="k-foot-note"></p>
       </form>
     </div>
   );
